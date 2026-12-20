@@ -167,3 +167,9 @@ GitHub Actions 使用 Windows 构建，并固定检出的源代码与 MeloongCor
 ### 相关资源
 - [PCL 下载](https://meloong.com/pcl)：下载可免费使用的正式版 PCL！
 - [帮助文档库](https://github.com/LTCatt/PCL2Help)：PCL 内置帮助文档的存储库
+
+---
+
+## License
+
+本项目遵循[《PCL 分发有限许可》](LICENCE)。
